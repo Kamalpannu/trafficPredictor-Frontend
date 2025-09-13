@@ -38,3 +38,19 @@ Clone the repository:
 ```bash
 git clone https://github.com/Kamalpannu/trafficPredictor-Frontend
 
+Install dependencies:
+npm install
+# or
+yarn install
+
+
+Add environment variable:
+NEXT_PUBLIC_API_URL=http://yoururl
+
+
+Run frontend locally:
+npm run dev
+# or
+yarn dev
+Open http://localhost:3000
+to view the app.
